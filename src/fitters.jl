@@ -53,7 +53,7 @@ end
 """
     kdemaxes(x, n = nothing)
 
-Find the most prominent occurences in a data series.
+Find the most prominent occurrences in a data series.
 Calculated by making a kernel density estimate and then finding the peaks of the
 KDE when treated as a signal.
 
